@@ -45,25 +45,21 @@ The application allows users to browse books, view detailed information, filter 
 
 ### Homepage
 
-![Homepage]
 <img width="1240" height="1817" alt="Homepage png" src="https://github.com/user-attachments/assets/7b2c6c32-544a-4b5d-b378-35baa019514a" />
 
 
 ### Category Filter
 
-![Filter]
 <img width="1240" height="726" alt="Catoegory Filter png" src="https://github.com/user-attachments/assets/42a3b016-ed97-43a2-8af8-b96f8ac78cee" />
 
 
 ### Book Details
 
-![Details]
 <img width="1240" height="906" alt="Book Details png" src="https://github.com/user-attachments/assets/c31981e8-f4de-4564-a1f3-78cd7b6df2b4" />
 
 
 ### Shopping Cart
 
-![Cart]
 <img width="1240" height="588" alt="Shoping Cart png" src="https://github.com/user-attachments/assets/b4a3f2fa-334e-408f-8990-04c282cdc8f6" />
 
 
@@ -97,4 +93,3 @@ This project helped me strengthen my skills in:
 Yashfa Arshad
 Information Technology Student
 
-Web Development Intern at Qwetrum Technologies
